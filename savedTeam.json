@@ -1,26 +1,38 @@
 [
   {
-    "name": "squirtle",
-    "id": 7
-  },
-  {
-    "name": "bulbasaur",
-    "id": 1
+    "name": "pikachu",
+    "id": 25,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "electric"
+        }
+      }
+    ]
   },
   {
     "name": "charmander",
-    "id": 4
+    "id": 4,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fire"
+        }
+      }
+    ]
   },
   {
-    "name": "ditto",
-    "id": 132
-  },
-  {
-    "name": "snorlax",
-    "id": 143
-  },
-  {
-    "name": "pikachu",
-    "id": 25
+    "name": "squirtle",
+    "id": 7,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "water"
+        }
+      }
+    ]
   }
 ]
